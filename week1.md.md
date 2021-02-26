@@ -1,5 +1,5 @@
 # 第一週筆記
-、、、html
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -11,4 +11,4 @@
 
 </body>
 </html>
-、、、
+```
