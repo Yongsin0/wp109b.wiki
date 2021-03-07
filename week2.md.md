@@ -15,6 +15,15 @@ HTML元素是從開始標記到結束標記的所有內容：
 < br >意思是換行。< / br >
 
 ```
+## 插入圖片
+插入圖片：<img src="img_girl.jpg"(圖檔名) width="500"(寬) height="600"(高)>
+
+## HTML屬性
+href屬性
+該<a>標籤定義的超鏈接。該 href屬性指定鏈接轉到的頁面的URL：
+舉例:<a href="https://www.w3schools.com">Visit W3Schools</a>
+
+
 
 ## color
 color: #ff(紅)00(綠)00(藍)
@@ -22,8 +31,7 @@ color: #ff(紅)00(綠)00(藍)
 
 二進制碼是255為最亮,綠色跟藍散皆為00,所以顏色為以最亮為主
 
-## 插入圖片
-插入圖片：<img src="img_girl.jpg"(圖檔名) width="500"(寬) height="600"(高)>
+
 
 
 ## 補充
