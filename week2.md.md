@@ -29,6 +29,14 @@ src屬性
 
 舉例:<img src="img_girl.jpg">
 
+alt屬性
+如果由於某種原因而無法顯示圖像，則標記的requiredalt屬性<img>指定圖像的備用文本。這可能是由於連接緩慢，src屬性錯誤或用戶使用屏幕閱讀器引起的。
+
+圖片如果不存在，會顯示這一行字  <img src="xxxx.jpg" alt="Girl with a jacket" width="500" height="600">
+
+
+
+
 
 ## color
 color: #ff(紅)00(綠)00(藍)
