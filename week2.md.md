@@ -21,8 +21,13 @@ HTML元素是從開始標記到結束標記的所有內容：
 ## HTML屬性
 href屬性
 該<a>標籤定義的超鏈接。該 href屬性指定鏈接轉到的頁面的URL：
+
 舉例:<a href="https://www.w3schools.com">Visit W3Schools</a>
 
+src屬性
+該<img>標籤是用來嵌入圖像中的HTML頁面。該src屬性指定要顯示的圖像的路徑：
+
+舉例:<img src="img_girl.jpg">
 
 
 ## color
@@ -30,8 +35,6 @@ color: #ff(紅)00(綠)00(藍)
 顏色是採用十六位進制ff
 
 二進制碼是255為最亮,綠色跟藍散皆為00,所以顏色為以最亮為主
-
-
 
 
 ## 補充
