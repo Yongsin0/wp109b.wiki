@@ -37,4 +37,13 @@ p::first-line {
   font-variant: small-caps;
 }
 ```
+# Combinators
+```
+ * descendant selector (space)
+ * child selector (>)
+ * adjacent sibling selector (+)
+ * general sibling selector (~)
+```
+
+
 
